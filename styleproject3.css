@@ -1,0 +1,292 @@
+
+.travelagency{
+    width: 1440px;
+    height: 4774px;
+}
+.herocontent {
+    width: 1200px;
+    height: 764px;
+    padding-top: 105px;
+    padding-left: 148px;
+    display: flex;
+}
+.image {
+    width: 783px;
+    height: 764px;
+}
+.plane {
+    width: 137px;
+    height: 95px;
+}
+.traveller {
+    width: 501px;
+    height: 500px;
+}
+.desc {
+    text-align: left;
+    width: 630px;
+    height: 535px;
+    display: flex;
+    flex-direction: column;
+}
+.tagline{
+    width: 410px;
+    height: 30px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: #DF6951;
+}
+.decore {
+    width: 385px;
+    height: 12px;
+    position: absolute;
+    top: 300px;
+    left: 393px;
+}
+.description {
+    width: 477px;
+    height: 90px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 30px;
+    color: #5E6282;
+}
+
+.heading {
+
+    width: 545px;
+    height: 267px;
+    font-family: Volkhov;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 89px;
+    color: #181E4B;
+}
+.button-container{
+  
+    width: 379px;
+    height: 60px;
+    display: flex;
+    gap: 44px;
+}
+.right-button{
+    width: 165px;
+    height: 52px;
+    display: flex;
+    gap: 38px;
+}
+
+.playbutton {
+    width: 52px;
+    height: 52px;
+}
+text.play-demo {
+    width: 92px;
+    height: 26px;
+    padding-top: 15px;
+}
+.left-button{
+        width: 170px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+
+.services {
+  text-align: center;
+  padding-top: 97px;
+
+}
+
+.category {
+  color: #5e6282;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.text-1 {
+  font-size: 42px;
+  margin: 12px 0 60px;
+}
+
+.wrapper {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: #fff;
+  width: 260px;
+  padding: 40px 24px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+p {
+  font-size: 14px;
+  color: #5e6282;
+  line-height: 1.6;
+}
+.category1{
+    position: relative;
+}
+
+
+
+
+.Destinations{
+     text-align: center;
+  padding: 80px 20px;
+}
+.selling{
+    color: #5E6282;
+  font-weight: 600;
+  letter-spacing: 0%;
+}
+.text2{
+    font-size: 50px;
+}
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 314px;
+   height: 457px;
+  background: #fff;
+  border-radius: 20px;
+}
+.cardimg {
+  width: 314px;
+  height: 320px;
+  object-fit: cover;
+}
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #5e6282;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #5e6282;
+}
+
+.days {
+  font-size: 14px;
+  color: #5e6282;
+}
+
+
+
+p2{
+  font-size: 18px;
+  color: #5e6282;
+  line-height: 100%;
+}
+h4{
+   font-size: 50px;
+  text-align: center;
+}
+
+
+.wrapper2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-left: 173px;
+}
+h5 {
+    width: 881px;
+    height: 108px;
+    font-size: 33px;
+    font-family: Poppins;
+    font-weight: 600;
+    line-height: 54px;
+}
+.section {
+    display: flex;
+}
+.subscribe{
+    width: 1356px;
+    height: 490px;
+    padding-left: 48px;
+}
+.logos{
+      display: flex;
+  gap: 2px;  
+  padding-left: 186px;  
+}
+.logo1 {
+    width: 130px;
+    height: 130px;
+}
+.logo2 {
+    padding-left: 75px;
+    padding-bottom: 52px;
+}
+.logo3 {
+    width: 241px;
+    height: 162px;
+    padding-top: 25px;
+}
+.logo4 {
+    width: 162px;
+    height: 62px;
+    padding-top: 35px;
+    padding-right: 15px;
+}
+.logo5 {
+    width: 94px;
+    height: 62px;
+    padding-left: 15px;
+    padding-top: 30px;
+}
+
+
+.testimonial {
+    width: 1165px;
+    height: 356px;
+}
+.wrapper3 {
+    display: flex;
+    padding-left: 186px;
+    gap: 60px;
+}
+.right3 {
+    width: 402px;
+    height: 96px;
+    font-family: Poppins;
+    color: #5E6282;
+}
+h1 {
+    width: 409px;
+    height: 130px;
+    size: 50px;
+    font-family: volkhov;
+    font-weight: 700;
+}
+
+.trip{
+    width: 1114px;
+    height: 492px;
+    padding-left: 200px;
+}
+.wrapper4{
+    display: flex;
+    JUSTIFY-CONTENT: center;
+}
