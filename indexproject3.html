@@ -13,48 +13,72 @@
 <div class="travelagency" >
         <main>
           <section class="my-navigation">
-                 <nav class="navbar navbar-expand-lg mycustomnav">
-  <div class="container-fluid">
-    <!--to add image i have removed navbar and written img i have also added width and height-->
-    <a class="navbar-brand" href="#">
-        <img
-        class="mylogo"
-         width="114.91194915771484px"
-          height="33.99400329589844px"
-           src="./images3/Jadoo.png"
-            alt=""></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+           <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<nav class="navbar navbar-expand-lg bg-light py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#">
+       <img src="./images3/Jadoo.png" alt="Logo" height="40"> 
+    </a>
+
+    <!-- Mobile Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+      <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-4">
+
         <li class="nav-item">
-          <a class="nav-link active mylink" aria-current="page" href="#">Home</a>
+          <a class="nav-link" href="#">Destinations</a>
         </li>
-       
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle mylink" href="#" role="button" data-bs-toggle="dropdown"
-           aria-expanded="false">
-            Dropdown
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
-          </ul>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Hotels</a>
         </li>
-        
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="#">Flights</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Bookings</a>
+        </li>
+
       </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
     </div>
+
+    <!-- Right Side -->
+    <div class="d-flex align-items-center gap-3">
+
+      <a href="#" class="text-decoration-none text-dark">Login</a>
+
+      <a href="#" class="btn btn-outline-dark px-4">Sign up</a>
+
+      <!-- Language Dropdown -->
+      <div class="dropdown">
+        <a class="dropdown-toggle text-decoration-none text-dark" href="#" role="button" data-bs-toggle="dropdown">
+          EN
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">EN</a></li>
+          <li><a class="dropdown-item" href="#">FR</a></li>
+          <li><a class="dropdown-item" href="#">ES</a></li>
+        </ul>
+      </div>
+
+    </div>
+
   </div>
 </nav>
-            </section>
-            
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+            </section>        
        <section class="herocontent">
              <div class="desc">
         <span class="tagline">Best Destinations around the world</span>
@@ -193,41 +217,90 @@ in 3 easy steps</h1>
            </div>
            </div>
       </section>
-      <section class="footer"> 
+      <section class="footersec">
+      <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<footer class="bg-light pt-5 pb-4">
   <div class="container">
     <div class="row">
-      <div class="col-md-6 mb-3">
-        <h5>Your Brand</h5>
-        <p class="small">
-          Short description about your website or company.
+
+      <!-- Logo Section -->
+      <div class="col-md-3 mb-4">
+        <h3 class="fw-bold">Jadoo.</h3>
+        <p class="text-muted small">
+          Book your trip in minute, get full<br>
+          Control for much longer.
         </p>
       </div>
 
-      <div class="col-md-3 mb-3">
-        <h6>Links</h6>
+      <!-- Company -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Company</h6>
         <ul class="list-unstyled">
-          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
-          <li><a href="#" class="text-light text-decoration-none">About</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Services</a></li>
-          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">About</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Careers</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Mobile</a></li>
         </ul>
       </div>
 
-      <div class="col-md-3 mb-3">
-        <h6>Follow Us</h6>
-        <a href="#" class="text-light me-2"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="text-light me-2"><i class="bi bi-twitter"></i></a>
-        <a href="#" class="text-light"><i class="bi bi-instagram"></i></a>
+      <!-- Contact -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Contact</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-muted">Help/FAQ</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Press</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Affiliates</a></li>
+        </ul>
       </div>
-    </div>
 
-    <hr class="border-secondary">
+      <!-- More -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">More</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-muted">Airlinefees</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Airline</a></li>
+          <li><a href="#" class="text-decoration-none text-muted">Low fare tips</a></li>
+        </ul>
+      </div>
 
-    <div class="text-center small pb-3">
-      © 2026 Your Brand. All rights reserved.
+      <!-- Social + App -->
+      <div class="col-md-3 mb-4 text-md-end">
+        
+        <!-- Social Icons -->
+        <div class="mb-3">
+          <a href="#" class="me-2">
+            <img src="./images3/facebook.png" width="35">
+          </a>
+
+          <a href="#" class="me-2">
+            <img src="./images3/instagram.png" width="35">
+          </a>
+
+          <a href="#">
+            <img src="./images3/twitter.png" width="35">
+          </a>
+        </div>
+
+        <p class="fw-semibold">Discover our app</p>
+
+        <!-- App Store Buttons -->
+        <div>
+          <a href="#" class="me-2">
+            <img src="./images3/Google Play.png" width="80px"
+          </a>
+
+          <a href="#">
+            <img src="./images3/Play Store.png" width="80px">
+          </a>
+        </div>
+
+      </div>
+
     </div>
   </div>
-      </section>
+</footer>
+</section>
         </main>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 

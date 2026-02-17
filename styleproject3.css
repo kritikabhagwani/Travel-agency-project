@@ -13,6 +13,7 @@
 section.my-navigation {
     width: 1160px;
     height: 40px;
+    padding-left: 150px;
 }
 .image {
     width: 502px;
@@ -81,12 +82,11 @@ section.my-navigation {
     width: 165px;
     height: 52px;
     display: flex;
-    gap: 38px;
 }
 
 .playbutton {
-    width: 52px;
-    height: 52px;
+    width: 110px;
+    height: 110px;
 }
 text.play-demo {
     width: 92px;
@@ -165,8 +165,9 @@ p {
 .card-container {
   display: flex;
   justify-content: center;
-  gap: 40px;
+  gap: 65px;
   flex-wrap: wrap;
+  padding-left: 75px;
 }
 
 .card {
@@ -300,7 +301,7 @@ h1 {
     display: flex;
     JUSTIFY-CONTENT: center;
 }
-.footer {
+.footersec {
     padding-top: 400px;
     padding-left: 150px;
 }
